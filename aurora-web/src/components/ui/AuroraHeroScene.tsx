@@ -122,7 +122,7 @@ export const AuroraHeroScene: React.FC<AuroraHeroSceneProps> = ({ progress }) =>
           fillOpacity={Math.max(0, (progress - 0.75) * 4)}
           material-toneMapped={false}
           letterSpacing={0.4}
-          font="/fonts/EditorialNew-Italic.woff" // Placeholder for Voz Monumental
+          font={`${import.meta.env.BASE_URL}fonts/EditorialNew-Italic.woff`} // Placeholder for Voz Monumental
         >
           AURORA
         </Text>

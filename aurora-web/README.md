@@ -28,6 +28,12 @@ Pre-requisito: Node.js
 - `VITE_GEMINI_MODEL`: modelo do Gemini usado pelo chat
 - `APP_URL`: URL publica da aplicacao
 
+## Deploy no GitHub Pages
+
+O workflow `.github/workflows/pages.yml` publica automaticamente o build estático em cada push para `main`. O site institucional funciona sem a API de chat, que não é executada pelo GitHub Pages.
+
+O deploy usa a URL de projeto do GitHub Pages e inclui fallback para as rotas do React Router. Para usar um domínio próprio, configure-o nas configurações de Pages e ajuste o DNS separadamente.
+
 ## Deploy no Vercel
 
 O projeto esta preparado como app Vite estatico.

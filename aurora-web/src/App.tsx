@@ -55,7 +55,7 @@ export default function App() {
   }, []);
 
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL.replace(/\/$/, '')}>
       <div
         id="elysian-root"
         style={{ background: 'var(--page-bg)', color: 'var(--page-text)' }}

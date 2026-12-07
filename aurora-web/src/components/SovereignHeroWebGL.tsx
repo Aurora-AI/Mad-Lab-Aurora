@@ -337,7 +337,7 @@ const SovereignHeroWebGL: React.FC = () => {
       puzzleImageRef.current = img;
       redrawTextCanvas();
     };
-    img.src = '/assets/puzzle-pb.png';
+    img.src = `${import.meta.env.BASE_URL}assets/puzzle-pb.png`;
 
     const resize = () => {
       viewportWidth  = window.innerWidth;
@@ -457,7 +457,7 @@ const SovereignHeroWebGL: React.FC = () => {
           
           <React.Suspense fallback={null}>
             <ArcPuzzlePiece 
-              url="/assets/models/puzzle_v8_ktx2.glb" 
+              url={`${import.meta.env.BASE_URL}assets/models/puzzle_v8_ktx2.glb`}
               progress={isPreloaderDone ? postRevealRef.current : 0} 
             />
           </React.Suspense>

@@ -12,12 +12,12 @@ export default function PuzzleGroup() {
   const meshesRef = useRef<THREE.Mesh[]>([]);
 
   const textures = useTexture([
-    '/assets/1.png',
-    '/assets/2.png',
-    '/assets/3.png',
-    '/assets/4.png',
-    '/assets/5.png',
-    '/assets/puzzle-pb.png',
+    `${import.meta.env.BASE_URL}assets/1.png`,
+    `${import.meta.env.BASE_URL}assets/2.png`,
+    `${import.meta.env.BASE_URL}assets/3.png`,
+    `${import.meta.env.BASE_URL}assets/4.png`,
+    `${import.meta.env.BASE_URL}assets/5.png`,
+    `${import.meta.env.BASE_URL}assets/puzzle-pb.png`,
   ]);
 
   // Proporções (ajuste conforme necessário)

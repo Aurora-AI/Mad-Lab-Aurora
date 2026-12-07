@@ -7,11 +7,11 @@ gsap.registerPlugin(ScrollTrigger);
 
 // Assembly sequence: chaos → explosion → head emerging → assembled
 const FRAMES: { src: string; blend: React.CSSProperties['mixBlendMode'] }[] = [
-  { src: '/assets/4.png',         blend: 'multiply' }, // fully scattered
-  { src: '/assets/3.png',         blend: 'multiply' }, // slight grouping
-  { src: '/assets/2.png',         blend: 'multiply' }, // energy burst
-  { src: '/assets/5.png',         blend: 'multiply' }, // head emerging
-  { src: '/assets/puzzle-pb.png', blend: 'normal'   }, // assembled (dark bg)
+  { src: `${import.meta.env.BASE_URL}assets/4.png`,         blend: 'multiply' }, // fully scattered
+  { src: `${import.meta.env.BASE_URL}assets/3.png`,         blend: 'multiply' }, // slight grouping
+  { src: `${import.meta.env.BASE_URL}assets/2.png`,         blend: 'multiply' }, // energy burst
+  { src: `${import.meta.env.BASE_URL}assets/5.png`,         blend: 'multiply' }, // head emerging
+  { src: `${import.meta.env.BASE_URL}assets/puzzle-pb.png`, blend: 'normal'   }, // assembled (dark bg)
 ];
 
 // ── Palette ──────────────────────────────────────────────────────────────

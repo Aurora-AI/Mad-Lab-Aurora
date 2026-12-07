@@ -32,7 +32,7 @@ jobs:
       - run: npm ci --prefix aurora-web --no-audit --no-fund
       - run: npm run build --prefix aurora-web
         env:
-          VITE_BASE_PATH: /${{ github.event.repository.name }}/
+          VITE_BASE_PATH: /
       - run: cp aurora-web/dist/index.html aurora-web/dist/404.html
       - uses: actions/upload-pages-artifact@v3
         with:

@@ -30,9 +30,9 @@ Pre-requisito: Node.js
 
 ## Deploy no GitHub Pages
 
-O workflow `.github/workflows/pages.yml` publica automaticamente o build estático em cada push para `main`. O site institucional funciona sem a API de chat, que não é executada pelo GitHub Pages.
+O workflow `.github/workflows/pages.yml` publica automaticamente o build estático em cada push para `main`, usando o domínio `elysian.ia.br`. O site institucional funciona sem a API de chat, que não é executada pelo GitHub Pages.
 
-O deploy usa a URL de projeto do GitHub Pages e inclui fallback para as rotas do React Router. Para usar um domínio próprio, configure-o nas configurações de Pages e ajuste o DNS separadamente.
+Configure GitHub Pages em Settings → Pages → Build and deployment → Source: GitHub Actions. O domínio precisa apontar para o GitHub Pages no provedor DNS; para o domínio raiz, configure os registros A `185.199.108.153`, `185.199.109.153`, `185.199.110.153` e `185.199.111.153`. O deploy inclui fallback para as rotas do React Router.
 
 ## Deploy no Vercel
 
